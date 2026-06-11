@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Explorer</title>
+
+    <link rel="stylesheet" href="exam2css.css">
+</head>
+<body>
+
+<header class="header">
+
+    <div class="overlay"></div>
+
+    <div class="contenedor-logo">
+
+        <img src="./img/img_logo.png" class="logo">
+
+        <div class="contenido-header">
+
+            <h1 class="texto">Travel Explorer</h1>
+
+            <p class="subtexto">
+                Descubre lugares increíbles alrededor del mundo
+            </p>
+
+        </div>
+
+        <img src="./img/img_logo.png" class="logo">
+
+    </div>
+
+</header>
+
+<nav class="navbar">
+
+    <h1>MENÚ</h1>
+
+    <ul>
+
+        <li>
+            <a href="#" class="boton_nav" onclick="mostrarInicio()">
+                Inicio
+            </a>
+        </li>
+
+        <li>
+            <a href="#" class="boton_nav" onclick="mostrarDestinos()">
+                Destinos
+            </a>
+        </li>
+
+        <li>
+            <a href="#" class="boton_nav" onclick="mostrarHoteles()">
+                Hoteles
+            </a>
+        </li>
+
+        <li>
+            <a href="#" class="boton_nav" onclick="mostrarTours()">
+                Tours
+            </a>
+        </li>
+
+        <li>
+            <a href="#" class="boton_nav" onclick="mostrarContacto()">
+                Contacto
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
+
+<div class="container">
+
+    <aside class="sidebar">
+
+        <h2 class="texto_sidebar">
+            Destinos Populares
+        </h2>
+
+        <div class="box_sidebar" onclick="mostrarCerroNegro()">
+            🌋 Volcán Cerro Negro - León
+        </div>
+
+        <div class="box_sidebar" onclick="mostrarCornIsland()">
+            🏝️ Corn Island - Caribe Nicaragüense
+        </div>
+
+        <div class="box_sidebar" onclick="mostrarSanJuan()">
+            🌊 San Juan del Sur - Rivas
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <h2 class="texto_content" id="tituloContenido">
+            Bienvenido a Travel Explorer
+        </h2>
+
+        <div id="contenidoDinamico">
+
+            <p>
+                Nicaragua es uno de los destinos turísticos más hermosos
+                de Centroamérica. Sus playas paradisíacas, volcanes activos,
+                ciudades coloniales y reservas naturales atraen cada año a
+                miles de turistas nacionales e internacionales.
+            </p>
+
+            <br>
+
+            <p>
+                Este país ofrece una gran variedad de experiencias para los
+                viajeros que buscan aventura, relajación y cultura. Desde
+                practicar surf en las playas de San Juan del Sur hasta recorrer
+                las históricas calles de Granada y León.
+            </p>
+
+            <br>
+
+            <p>
+                Nuestro objetivo es inspirarte a explorar nuevos destinos y
+                vivir experiencias inolvidables en Nicaragua.
+            </p>
+
+        </div>
+
+        <!-- NUEVA GALERÍA DINÁMICA -->
+
+        <div id="galeriaContenido">
+
+            <!-- Imágenes dinámicas aquí -->
+
+        </div>
+
+    </main>
+
+</div>
+
+<section class="section">
+
+    <h2 class="texto_section">
+        Lugares Populares
+    </h2>
+
+    <div class="contenedor-cajas">
+
+        <div class="carrusel">
+
+            <button class="boton anterior" onclick="anterior()">
+                ❮
+            </button>
+
+            <img id="imagenCarrusel" src="./img/sanjuan.jpeg">
+
+            <button class="boton siguiente" onclick="siguiente()">
+                ❯
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <h2 class="texto_footer">
+        Travel Explorer
+    </h2>
+
+    <div class="footer-contenido">
+
+        <p>
+            © 2026 Armando Cortez | Turismo y Aventuras
+        </p>
+
+        <p class="iconos-footer">
+            🌎 ✈️ 📸 🌴
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="principal_script.js"></script>
+
+</body>
+</html>
